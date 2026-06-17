@@ -1,0 +1,28 @@
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# --- 环境变量（含密码） ---
+.env
+
+# --- 模型文件（二进制大文件，可由脚本重训生成） ---
+模型文件/*.pkl
+
+# --- 选股池数据（可由脚本重新生成） ---
+选股池数据/*.csv
+
+# --- 运行时缓存 ---
+脚本/1_数据采集/data_cache/
+
+# --- IDE / OS ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
