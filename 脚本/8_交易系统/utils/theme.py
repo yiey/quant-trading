@@ -55,7 +55,27 @@ def _get_css():
     }
     [data-testid="stSidebar"] [data-testid="stMarkdownContainer"],
     [data-testid="stSidebar"] [data-testid="stHeader"] {
-        color: #e2e8f0;
+        color: #f1f5f9;
+    }
+
+    /* ===== 侧边栏导航（页面切换） ===== */
+    [data-testid="stSidebarNav"]::before {
+        color: #f1f5f9 !important;
+        font-weight: 600 !important;
+    }
+    [data-testid="stSidebarNav"] span,
+    [data-testid="stSidebarNav"] a {
+        color: #e2e8f0 !important;
+        font-size: 0.9rem !important;
+    }
+    [data-testid="stSidebarNav"] a:hover {
+        color: #ffffff !important;
+        background: rgba(255,255,255,0.08) !important;
+    }
+    [data-testid="stSidebarNav"] a:active,
+    [data-testid="stSidebarNav"] a:focus {
+        color: #ffffff !important;
+        background: rgba(255,255,255,0.12) !important;
     }
 
     /* ===== 侧边栏标题 ===== */
@@ -68,7 +88,7 @@ def _get_css():
         margin-bottom: 1rem !important;
     }
     [data-testid="stSidebar"] h3 {
-        color: #94a3b8 !important;
+        color: #f1f5f9 !important;
         font-size: 0.85rem !important;
         font-weight: 600 !important;
         text-transform: uppercase;
@@ -76,7 +96,7 @@ def _get_css():
         margin-top: 1.25rem !important;
     }
     [data-testid="stSidebar"] label {
-        color: #cbd5e1 !important;
+        color: #e2e8f0 !important;
         font-size: 0.88rem !important;
     }
     [data-testid="stSidebar"] .stSelectbox > label > div,
@@ -87,7 +107,7 @@ def _get_css():
     [data-testid="stSidebar"] .stRadio > label > div,
     [data-testid="stSidebar"] .stNumberInput > label > div,
     [data-testid="stSidebar"] .stMultiselect > label > div {
-        color: #cbd5e1 !important;
+        color: #e2e8f0 !important;
         font-size: 0.87rem !important;
     }
 

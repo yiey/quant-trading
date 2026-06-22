@@ -30,7 +30,7 @@ _MODEL_DIR_NAME = '模型文件'
 
 # 数据库配置（优先从环境变量读取，避免密码硬编码）
 DB_CONFIG = {
-    'host': os.environ.get('STOCK_DB_HOST', '10.22.90.197'),
+    'host': os.environ.get('STOCK_DB_HOST', '127.0.0.1'),
     'user': os.environ.get('STOCK_DB_USER', 'stock_user'),
     'password': os.environ.get('STOCK_DB_PASSWORD', '123456'),
     'database': os.environ.get('STOCK_DB_NAME', 'stock_data'),

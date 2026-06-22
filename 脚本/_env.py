@@ -15,7 +15,7 @@
 import os
 
 DB_CONFIG = {
-    'host': os.environ.get('STOCK_DB_HOST', '10.22.90.197'),
+    'host': os.environ.get('STOCK_DB_HOST', '127.0.0.1'),
     'port': int(os.environ.get('STOCK_DB_PORT', '3306')),
     'user': os.environ.get('STOCK_DB_USER', 'stock_user'),
     'password': os.environ.get('STOCK_DB_PASSWORD', '123456'),
